@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="dashboard">
+  <aside class="sidebar">
+    <h2>Dashboard</h2>
+
+    <a href="#" onclick="showHome()">Home</a>
+    <a href="#" onclick="showProfile()">Profile</a>
+    <a href="#" onclick="showTasks()">Tasks</a>
+    <a href="#" id="adminLink" onclick="showAdmin()">Admin Panel</a>
+
+    <button id="logoutBtn">Logout</button>
+  </aside>
+
+  <main class="main">
+    <div id="loading"></div>
+    <div id="content"></div>
+  </main>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
